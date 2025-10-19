@@ -1,0 +1,3 @@
+MIT License (sample) — modify as needed.
+
+Copyright (c) 2025 Carthago Offices

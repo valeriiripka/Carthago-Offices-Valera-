@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carthago Offices — Premium Office Spaces in Cartagena</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Carthago Offices logo" class="logo" />
+        <div class="brand-text">
+          <h1>Carthago Offices</h1>
+          <p class="tagline">Premium Office Spaces — Cartagena, Spain</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#spaces">Spaces</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#contact">Book a Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h2>Elegance, Location, and Exceptional Service</h2>
+          <p class="lead">Carthago Offices offers refined, fully-serviced office spaces in the historic heart of Cartagena. Designed for professionals who value quality, privacy and a prestigious business address.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#contact">Schedule a visit</a>
+            <a class="ghost" href="#spaces">See spaces</a>
+          </div>
+          <ul class="highlights">
+            <li>Prime location — Calle Mayor, 12, Cartagena</li>
+            <li>Flexible leasing and turnkey fit-outs</li>
+            <li>Concierge, meeting rooms, and secure 24/7 access</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <!-- Decorative olive leaves SVG (inspired by your documents) -->
+          <div class="olive-card">
+            <svg viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg" class="olive-svg">
+              <defs>
+                <linearGradient id="g2" x1="0" x2="1">
+                  <stop offset="0" stop-color="#f7fbf6"/>
+                  <stop offset="1" stop-color="#ffffff"/>
+                </linearGradient>
+              </defs>
+              <rect width="420" height="300" rx="24" fill="url(#g2)"/>
+              <g fill="#3b5a2b" transform="translate(20,20) scale(1.0)">
+                <ellipse cx="60" cy="60" rx="34" ry="14"/>
+                <ellipse cx="120" cy="40" rx="36" ry="16"/>
+                <ellipse cx="180" cy="80" rx="44" ry="18"/>
+                <path d="M30 180 C90 140, 210 120, 300 160 C260 200, 160 210, 70 190 z" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <div class="two-col">
+        <div>
+          <h3>About Carthago Offices</h3>
+          <p>We specialize in premium office solutions for businesses seeking presence in Cartagena. Our spaces combine classic Mediterranean charm with modern amenities: high-speed internet, meeting facilities, on-demand reception, and an attentive property team.</p>
+          <p class="muted">We use thoughtful materials, natural accents (olive-leaf motifs), and high-quality finishes so your clients and team feel confidence the moment they walk in.</p>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-num">2016</div>
+            <div class="stat-label">Established</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">12+</div>
+            <div class="stat-label">Meeting Rooms</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Access & Security</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="spaces" class="container section">
+      <h3>Spaces & Services</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Private Offices</h4>
+          <p>Fully furnished offices, tailor-made layouts, available from single desks to entire floors.</p>
+        </article>
+        <article class="card">
+          <h4>Serviced Suites</h4>
+          <p>Move-in ready suites with reception, dedicated phone lines and support services.</p>
+        </article>
+        <article class="card">
+          <h4>Meeting & Event Spaces</h4>
+          <p>Professional meeting rooms with AV and catering options for client presentations and workshops.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section contact-section">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact & Visit</h3>
+          <p class="muted">Office visits by appointment only to ensure personalised attention.</p>
+          <p><strong>Address</strong><br/>Calle Mayor, 12, Cartagena, Murcia, Spain</p>
+          <p><strong>Email</strong><br/>hello@carthago.example</p>
+          <p><strong>Phone</strong><br/>+34 600 000 000</p>
+
+          <div class="map-wrap">
+            <iframe title="Cartagena map" src="https://www.google.com/maps?q=Calle+Mayor+12+Cartagena+Spain&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you — we will contact you shortly.');">
+          <label>Full name<input required type="text" name="name" placeholder="Your name"></label>
+          <label>Email<input required type="email" name="email" placeholder="you@company.com"></label>
+          <label>Message<textarea required name="message" rows="5" placeholder="Tell us about your inquiry"></textarea></label>
+          <div class="form-actions">
+            <button class="btn" type="submit">Send message</button>
+            <button type="button" class="ghost">Request call</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Carthago Offices — Calle Mayor 12, Cartagena • All rights reserved.</div>
+      <div class="social">Designed with care • Olive-inspired details</div>
+    </div>
+  </footer>
+</body>
+</html>
